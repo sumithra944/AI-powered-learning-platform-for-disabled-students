@@ -1,0 +1,10 @@
+:focus-visible{outline:3px solid #ff9f1c;outline-offset:3px}
+body.high-contrast{--bg:#000;--text:#fff;--card:#000;--line:#fff;--main:#ffd400;--deep:#ffd400;--soft:#111;--lav:#111;--muted:#fff;--btn-text:#000;--shadow:none}
+body.high-contrast .site-header,body.high-contrast .site-footer,body.high-contrast .hero,body.high-contrast .a11y-bar,body.high-contrast .copy{background:#000;color:#fff}
+body.high-contrast .btn.ghost,body.high-contrast .opt,body.high-contrast .list button,body.high-contrast input,body.high-contrast textarea,body.high-contrast select{background:#000;color:#fff;border-color:#fff}
+body.high-contrast .bubble.ai,body.high-contrast .opt.right,body.high-contrast .opt.wrong{background:#000;color:#fff;border:2px solid #ffd400}
+body.high-contrast .a11y-bar button{background:#000;color:#fff;border-color:#fff}
+body.high-contrast .a11y-bar button[aria-pressed="true"]{background:#ffd400;color:#000}
+body.reading-mode main{font-family:Verdana,"Atkinson Hyperlegible",sans-serif;letter-spacing:.03em;word-spacing:.12em;line-height:2}
+body.reading-mode main{background:#fffbe8}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

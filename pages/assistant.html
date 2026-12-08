@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Assistant | OpenPath</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+<link rel="stylesheet" href="../css/accessibility.css">
+</head>
+<body data-base="../">
+<div id="site-header"></div>
+<main id="main"><div class="wrap" style="max-width:48rem">
+  <div class="page-head"><h1>AI Assistant</h1><p><span class="mode" id="mode" role="status"></span></p></div>
+  <label for="level">My learning level</label>
+  <select id="level"><option value="beginner">Beginner (simple words)</option><option value="intermediate">Intermediate</option><option value="advanced">Advanced</option></select>
+  <div class="card chat" id="chat" aria-live="polite" style="margin-top:1rem"></div>
+  <form class="chat-form" id="chat-form"><label class="sr" for="chat-input">Your question</label><input id="chat-input" placeholder="Ask a question, e.g. What is a fraction?" autocomplete="off" required><button class="btn" type="submit">Send</button></form>
+  <div class="row"><button class="btn ghost small" id="clear-chat" type="button">Clear chat</button></div>
+</div></main>
+<div id="site-footer"></div>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/accessibility.js"></script>
+<script src="../js/ai-assistant.js"></script>
+</body></html>
